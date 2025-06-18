@@ -1,0 +1,68 @@
+# ✅ Types of Key OOP Concepts in Python
+
+# 🔷 1. Types of Inheritance:
+# ➤ Single Inheritance:
+#     One child class inherits from one parent class.
+#     class A: pass
+#     class B(A): pass
+
+# ➤ Multiple Inheritance:
+#     One child class inherits from multiple parent classes.
+#     class A: pass
+#     class B: pass
+#     class C(A, B): pass
+
+# ➤ Multilevel Inheritance:
+#     A class inherits from a child class which itself inherits from another class.
+#     class A: pass
+#     class B(A): pass
+#     class C(B): pass
+
+# ➤ Hierarchical Inheritance:
+#     Multiple child classes inherit from the same parent class.
+#     class A: pass
+#     class B(A): pass
+#     class C(A): pass
+
+# ➤ Hybrid Inheritance:
+#     Combination of more than one type of inheritance.
+#     (Usually resolved using Method Resolution Order (MRO))
+
+# 🔷 2. Types of Polymorphism:
+# ➤ Compile-Time Polymorphism (not supported in Python like C++, but mimicked by default arguments or function overloading via `@singledispatch`)
+# ➤ Runtime Polymorphism (Method Overriding):
+#     class Animal:
+#         def speak(self): print("Generic sound")
+#     class Dog(Animal):
+#         def speak(self): print("Bark")
+
+# ➤ Operator Overloading:
+#     class A:
+#         def __add__(self, other): return A()
+
+# 🔷 3. Types of Abstraction:
+# ➤ Partial Abstraction:
+#     Some methods are abstract, some are concrete.
+# ➤ Complete Abstraction:
+#     All methods in the class are abstract.
+
+# Python uses the `abc` module for abstraction:
+#     from abc import ABC, abstractmethod
+
+# 🔷 4. Types of Encapsulation:
+# ➤ Public Members: Accessible from anywhere.
+# ➤ Protected Members (_variable): Intended for internal use; accessible in subclass.
+# ➤ Private Members (__variable): Only accessible inside the class (name mangling).
+
+# 🔷 5. Types of Classes:
+# ➤ Concrete Class: Fully defined class with all method implementations.
+# ➤ Abstract Class: Cannot be instantiated; contains abstract methods.
+# ➤ Static Class (using @staticmethod): Methods without self or cls.
+# ➤ Final Class (not directly in Python but can be mimicked using metaclasses or third-party libs).
+
+# 🔷 6. Types of Methods:
+# ➤ Instance Method: Takes `self`, operates on object instance.
+# ➤ Class Method: Takes `cls`, operates on class-level data.
+# ➤ Static Method: No self or cls, behaves like a regular function within class.
+
+# ✅ This classification helps you understand and master the structure and flexibility of Python OOP.
